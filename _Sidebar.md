@@ -7,3 +7,8 @@
  * Brushless motors
  * ESC
  * LiPo
+* Desarrollo
+ * Comprensión del IMU
+ * Elaboración balancín
+ * Control balancín
+ * 
