@@ -1,5 +1,3 @@
-Porque realizar un dron
-
 El objetivo de este TFG, es el desarrollo integral de un dron, desde el montaje hasta la programación del control del mismo.
 La gran demanda de estos dispositivos se basa en la elevada versatilidad que ofrecen al pequeño consumidor, a lo que, además, se le añade la variedad de conocimientos electrónicos e informáticos que se requieren para su elaboración. 
 Con el fin de citar alguno de los mismos y aplicarlo al Grado cursado, se emplean y se ponen en práctica conocimientos adquiridos en la asignaturas de:
