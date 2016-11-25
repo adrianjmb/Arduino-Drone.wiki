@@ -20,10 +20,28 @@ Igualmente, dispone de pines accesibles para conectar distintos sensores y actua
 
 ## Comparativa
 
-|Placa|Ventajas|Desventajas|
-|-----|--------|-----------|
-|Arduino|||
-|-----|--------|-----------|
-|RaspberryPI|||
-|-----|--------|-----------|
-|Micro Bit|||
+|Placa       |Ventajas                                                                                             |Desventajas                               |
+|------------|-----------------------------------------------------------------------------------------------------|------------------------------------------|
+|Arduino     |* Multitud de I/O (hasta 54 digitales y 16 analógicos en el Arduino Mega)                            |* No acepta la multitarea                 |
+|            |* Tensiones y corrientes de salida ampliamente usadas en los sensores y actuadores comunes (5 y 3,3V)|* Baja memoria (0.002MB)                  |
+|            |* Trabaja en tiempo real                                                                             |* Baja velocidad de procesamiento         |
+|            |* Entorno de desarollo intregrado (IDE) disponible en múltiples plataformas                          |                                          |
+|RaspberryPI |* Multitud de puertos de I/O (27 pines GPIO)                                                         |* Mayor dificultad en la programación     |
+|            |* Alta velocidad de procesamiento (1,2 GHz)                                                          |* No trabaja en tiempo real               |
+|            |* Tensiones y corrientes de salida ampliamente usadas en los sensores y actuadores comunes (5 y 3,3V)|* Necesidad de un SO para cualquier cosa  |
+|            |* Acepta la multitarea                                                                               |                                          |
+|Micro Bit   |* Alta velocidad de procesamiento                                                                    |* Voltaje único de salida de 3V           |
+|            |* Acelerómetro, giróscopo y magentómetro incorporado                                                 |                                          |
+|            |* Alta disponibilidad de puertos de I/O (3 analógicos y 20 digitales)                                |                                          |
+|            |* Programable en varios lenguajes                                                                    |                                          |
+
+Entre estas tres opciones, cada una con sus ventajas y desventajas, se ha elegido **Arduino**, debido a su capacidad de trabajar en tiempo real, así como la funcionalidad de su IDE y la gran cantidad de módulos compatibles en el mercado. Las otras dos placas serían viables para realizar el proyecto, pero se considera que la placa que adecua sus características de una forma más adecuada es la mencionada Arduino.
+
+## Arduino
+
+Escogido Arduino como placa electrónica de desarrollo, es necesario escoger uno entre los modelos disponibles en el mercado:
+
+* **Arduino UNO:** Modelo con funcionalidades básicas. Parte de un microcontrolador ATmega328, con 32KB de memoria flash y 1KB de memoria EEPROM. Dispone de 14 pines I/O digitales, de los cuales 6 pueden actuar como salidas PWM, y 6 pines de entrada analógica. El voltaje de alimentación está entre 7-12V y sus entradas y salidas tienen un voltaje máximo de 5V e intensidad máxima de 40mA.
+* **Arduino Mini:** La placa más compacta de Arduino, reduciendo también las prestaciones. Se basa en un ATmega32u4, con 32KB de memoria flash y 1KB de memoria EEPROM. Posee 20 pines I/O digitales, de los cuales 7 pueden usar PWM y 12 entradas analógicas. El voltaje de alimentación está entre 7-12V y sus entradas y salidas tienen un voltaje máximo de 5V e intensidad máxima de 40mA, al igual que en el Arduino UNO. 
+* **Arduino Mega:** Uno de los modelos más potentes de Arduino. Su controlador es un ARmega 2560, con 256KB de memoria flash y 4KB de memoria EEPROM. Incorpora 54 pines I/O digitales, de los cuales 15 permiten PWM y 16 entradas analógicas. Como en todos los modelos, el voltaje de alimentación está entre 7-12V y sus entradas y salidas tienen un voltaje máximo de 5V e intensidad máxima de 40mA.
+* Existen además varios modelos enfocados más hacia el internet de las cosas (IoT según sus siglas en inglés) como el Arduino Leonardo, Arduino Yun, Arduino Ethernet, etc. cuyas funcionalidades se basan más en la comunicación a través de internet con distintos sensores y actuadores.
