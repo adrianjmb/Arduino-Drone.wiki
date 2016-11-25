@@ -62,7 +62,7 @@ void loop() {
 }
 ```
 
-> *Todas las ordenes tienen que acabar en un **;** , es el modo que usa el IDE de Arduino para separar una instrucción de otra.*
+> *Todas las ordenes tienen que acabar en un* **;** *, es el modo que usa el IDE de Arduino para separar una instrucción de otra.*
 
 
 
