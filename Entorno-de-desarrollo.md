@@ -25,7 +25,7 @@ Igualmente, dispone de pines accesibles para conectar distintos sensores y actua
 |Arduino     |* Multitud de I/O (hasta 54 digitales y 16 analógicos en el Arduino Mega)                            |* No acepta la multitarea                 |
 |            |* Tensiones y corrientes de salida ampliamente usadas en los sensores y actuadores comunes (5 y 3,3V)|* Baja memoria (0.002MB)                  |
 |            |* Trabaja en tiempo real                                                                             |* Baja velocidad de procesamiento         |
-|            |* Entorno de desarollo intregrado (IDE) disponible en múltiples plataformas                          |                                          |
+|            |* Entorno de desarollo intregrado ([IDE](https://github.com/adrianjmb/Arduino-Drone/wiki/Arduino-IDE)) disponible en múltiples plataformas                          |                                          |
 |RaspberryPI |* Multitud de puertos de I/O (27 pines GPIO)                                                         |* Mayor dificultad en la programación     |
 |            |* Alta velocidad de procesamiento (1,2 GHz)                                                          |* No trabaja en tiempo real               |
 |            |* Tensiones y corrientes de salida ampliamente usadas en los sensores y actuadores comunes (5 y 3,3V)|* Necesidad de un SO para cualquier cosa  |
