@@ -4,7 +4,7 @@
  * Arduino MEGA
  * Arduino IDE
 * Componentes necesarios
- * Arduino Mega
+ * [Arduino Mega](https://github.com/adrianjmb/Arduino-Drone/wiki/Arduino-Mega)
  * IMU
  * Brushless motors
  * ESC
