@@ -10,7 +10,7 @@ Desde la primera guerra mundial, se conocen como **vehículos aéreos no tripula
 
 ![UAV](http://blog.datafox.com/content/images/2014/04/MQ-9_Reaper_in_flight_2007.jpg)
 
-** Se puede meter tipos de drones según tamaño y morfología**
+**Se puede meter tipos de drones según tamaño y morfología**
 
 Sin embargo, este tipo de vehículos ha sufrido un auge en la demanda de consumidores, no tanto de profesionales, sino de consumidores particulares. Esta demanda se centra en dispositivos de pequeño tamaño, que dispongan de la capacidad de servir de medio de grabación aéreo.
 La designación actual que se le da a estos dispositivos, que tanto se han expandido es **dron**.
