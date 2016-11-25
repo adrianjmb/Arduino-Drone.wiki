@@ -36,7 +36,7 @@ El primer paso para el uso de Arduino es configurar el IDE para que se comunique
 ### Formato básico del código
 
 El IDE de Arduino está estructurado de una forma sencilla para su uso, este se puede dividir en 3 *"zonas"* imaginarias:
-* Llamada de las variables y librerías: En el inicio del programa se llaman a las variables que formarán parte del programa, así como las librerías que se deben incluir:
+* **Llamada de las variables y librerías:** En el inicio del programa se llaman a las variables que formarán parte del programa, así como las librerías que se deben incluir:
 ```
 #define variable 10      // Definir una variable
 #include <libreria.h>    // Incluir una librería
