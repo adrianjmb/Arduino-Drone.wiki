@@ -46,4 +46,4 @@ Escogido Arduino como placa electrónica de desarrollo, es necesario escoger uno
 * **Arduino Mega:** Uno de los modelos más potentes de Arduino. Su controlador es un ARmega 2560, con 256KB de memoria flash y 4KB de memoria EEPROM. Incorpora 54 pines I/O digitales, de los cuales 15 permiten PWM y 16 entradas analógicas. Como en todos los modelos, el voltaje de alimentación está entre 7-12V y sus entradas y salidas tienen un voltaje máximo de 5V e intensidad máxima de 40mA.
 * Existen además varios modelos enfocados más hacia el internet de las cosas (IoT según sus siglas en inglés) como el Arduino Leonardo, Arduino Yun, Arduino Ethernet, etc. cuyas funcionalidades se basan más en la comunicación a través de internet con distintos sensores y actuadores.
 
-Por sus capacidades frente al resto, el modelo que se va a utilizar es el Arduino Mega.
+Por sus capacidades frente al resto, el modelo que se va a utilizar es el [Arduino Mega](https://github.com/adrianjmb/Arduino-Drone/wiki/Arduino-Mega).
