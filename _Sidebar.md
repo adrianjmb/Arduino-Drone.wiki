@@ -1,6 +1,8 @@
 * [Introducción](https://github.com/adrianjmb/Arduino-Drone/wiki)
  * [Objetivos](https://github.com/adrianjmb/Arduino-Drone/wiki/Objetivos)
-* Desarollo en Arduino
+* [Desarollo en Arduino](https://github.com/adrianjmb/Arduino-Drone/wiki/Entorno-de-desarrollo)
+ * Arduino MEGA
+ * Arduino IDE
 * Componentes necesarios
  * Arduino Mega
  * IMU
